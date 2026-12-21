@@ -111,14 +111,14 @@ Public GitHub activity — my own repos and contributions to others, refreshed d
 ### 🕒 Recent activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#10501](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/10501) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
-2. ℹ️ Unlabeled PR [#10501](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/10501) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
-3. ℹ️ Labeled PR [#10879](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/10879) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
-4. ℹ️ Unlabeled PR [#10879](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/10879) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
-5. 🗣 Commented on [#10879](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/10879#issuecomment-7876872807) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
-6. ℹ️ Labeled PR [#10879](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/10879) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
-7. ℹ️ Unlabeled PR [#10879](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/10879) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
-8. ℹ️ Labeled PR [#10879](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/10879) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
+1. 🎉 Merged PR [#11019](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/11019) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
+2. 🎉 Merged PR [#11020](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/11020) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
+3. 🔒 Closed issue [#11007](https://github.com/aldevtools/BusinessCentral.AL.Runner/issues/11007) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
+4. 🎉 Merged PR [#11031](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/11031) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
+5. 🔒 Closed issue [#11005](https://github.com/aldevtools/BusinessCentral.AL.Runner/issues/11005) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
+6. ℹ️ Unlabeled PR [#11032](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/11032) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
+7. ℹ️ Labeled PR [#11032](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/11032) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
+8. ℹ️ Unlabeled PR [#11032](https://github.com/aldevtools/BusinessCentral.AL.Runner/pull/11032) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
 <!--END_SECTION:activity-->
 
 ### 📝 Latest posts from [stefanmaron.com](https://stefanmaron.com)
